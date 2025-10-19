@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wawa's Page 🌸</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff7eb3, #ff758c, #ffb199);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px 0;
+            animation: fadeInDown 1s ease;
+        }
+
+        h1 {
+            color: #ff007f;
+            margin: 0;
+        }
+
+        main {
+            padding: 30px;
+            animation: fadeIn 1.5s ease;
+        }
+
+        img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-top: 15px;
+            border: 5px solid white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        button {
+            background-color: #ff007f;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        button:hover {
+            background-color: #ff4fa1;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            background-color: #fff;
+            padding: 15px;
+            font-size: 14px;
+            color: #666;
+            margin-top: 40px;
+            box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+        }
+
+        .social-icons {
+            margin-top: 25px;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: white;
+            font-size: 24px;
+            transition: transform 0.3s, color 0.3s;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+            color: #ffe7f3;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes fadeInDown {
+            from {opacity: 0; transform: translateY(-50px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Dunia Wawa 🌸</h1>
+    </header>
+
+    <main>
+        <h2>Hai, Aku <span style="color:#fff;">Salma Lazwani</span> ✨</h2>
+        <p>Teman-teman bisa panggil aku <b>Wawa</b>!<br>
+        Namaku Wawa, nama lengkapku Salma Lazwani. Aku lahir pada tanggal 19 Maret 2006, di tengah keluarga yang telah lama menanti kehadiran seorang anak. Sejak kecil, aku sering dipanggil Cua—nama kecil yang entah berasal dari mana, tapi selalu membuatku merasa dekat dengan masa kecil yang penuh kasih.
+
+Ayahku bernama As’ad, sosok yang tegas namun lembut, dan ibuku Nurpadlah, perempuan penyayang yang selalu menjadi tempatku bersandar. Aku adalah anak pertama dari empat bersaudara, dan sejak kecil aku merasa memiliki tanggung jawab lebih—bukan hanya untuk diriku sendiri, tetapi juga untuk adik-adikku yang menatapku sebagai panutan.
+
+Kini, aku melangkah ke babak baru dalam hidupku. Aku adalah mahasiswa Teknik Elektronika di PENS (Politeknik Elektronika Negeri Surabaya). Dunia teknik bukan hal yang mudah, tapi di sanalah aku menemukan diriku—di antara rangkaian kabel, kode program, dan suara mesin yang berpadu dengan mimpiku untuk menciptakan sesuatu yang bermanfaat.
+
+Setiap hari di kampus bukan sekadar tentang tugas atau praktikum, tapi tentang perjalanan mencari jati diri: siapa aku, dan apa yang ingin aku tinggalkan di dunia ini. Dari seorang gadis kecil bernama Cua, kini aku belajar menjadi Wawa, perempuan yang berani bermimpi dan berjuang mewujudkannya.Aku suka hal-hal berbau teknologi, desain, dan hal-hal yang bikin bahagia 💖</p>
+
+     
+
+        <button onclick="tampilkanPesan()">Klik Aku 💌</button>
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/salmalazwani19_" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/akuwawahahahah" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Nice To Meet You 💕 
+    </footer>
+
+    <script>
+        function tampilkanPesan() {
+            alert("Halo! 🌸 Ini Wawa — follow aku di Instagram ya: @salmalazwani19_ & @akuwawahahahah 😄");
+        }
+    </script>
+</body>
+</html>
